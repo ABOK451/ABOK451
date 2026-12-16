@@ -1,26 +1,24 @@
-<img src="assets/banner.svg" width="100%" alt="Alan Venegas, fullstack developer, México">
+<img src="assets/hero.svg" width="100%" alt="Alan Venegas, fullstack developer. Angular, Node.js, TypeScript, SQL">
 
-Desarrollo aplicaciones web con Angular, Node.js y bases de datos SQL.<br>Actualmente soy Ingeniero de Software en Cybersoft.
+Desarrollo aplicaciones web de principio a fin. Actualmente soy Ingeniero de Software en Cybersoft.
 
-[Portafolio](https://portafolio-red-one.vercel.app) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/alan-omar-venegas-cadena-618511312/) &nbsp;·&nbsp; [Correo](mailto:avoc451@gmail.com)
+<a href="https://portafolio-red-one.vercel.app"><img src="assets/btn-portafolio.svg" width="130" alt="Portafolio"></a> <a href="https://www.linkedin.com/in/alan-omar-venegas-cadena-618511312/"><img src="assets/btn-linkedin.svg" width="130" alt="LinkedIn"></a> <a href="mailto:avoc451@gmail.com"><img src="assets/btn-correo.svg" width="130" alt="Correo: avoc451@gmail.com"></a>
 
 <br>
 
 ### Proyectos
 
-**[Inventario](https://github.com/ABOK451/appwebpro-backend)**<br>Control de productos y movimientos, con reportes en PDF y Excel. En equipo. [Ver frontend](https://github.com/ABOK451/inventario-front)
+<a href="https://github.com/ABOK451/appwebpro-backend"><img src="assets/inventario.svg" width="390" alt="Inventario: productos, movimientos y reportes en PDF y Excel. Angular, Node.js, PostgreSQL"></a> <a href="https://github.com/ABOK451/huella"><img src="assets/huella.svg" width="390" alt="Huella: app móvil de retos ecológicos diarios. Flutter, Node.js, Sequelize"></a> <a href="https://github.com/ABOK451/abandono-u4"><img src="assets/abandono.svg" width="390" alt="Abandono escolar: análisis de datos de estudiantes con K-Means. Angular, FastAPI, scikit-learn"></a> <a href="https://la-dona.onrender.com/"><img src="assets/la-dona.svg" width="390" alt="La Doña: sitio web y módulos de gestión para un restaurante. Angular, Node.js, MySQL"></a>
 
-**[Huella](https://github.com/ABOK451/huella)**<br>App móvil de retos ecológicos diarios. En equipo. [Ver backend](https://github.com/ABOK451/huella-backend)
-
-**[Abandono escolar](https://github.com/ABOK451/abandono-u4)**<br>Análisis de datos de estudiantes con K-Means. En equipo.
-
-**[La Doña](https://la-dona.onrender.com/)**<br>Sitio web y módulos de gestión para un restaurante.
+<sub>Inventario, Huella y Abandono escolar son proyectos en equipo. Más código: <a href="https://github.com/ABOK451/inventario-front">frontend de Inventario</a> y <a href="https://github.com/ABOK451/huella-backend">backend de Huella</a>.</sub>
 
 <br>
 
 ### Stack
 
-Angular, TypeScript, Node.js, Express, MariaDB, MySQL, PostgreSQL<br><sub>También: Ionic, React, Flutter, MongoDB, Python, Docker</sub>
+`Angular` `TypeScript` `JavaScript` `Node.js` `Express` `MariaDB` `MySQL` `PostgreSQL`
+
+<sub>También: Ionic, React, Flutter, MongoDB, Python, Docker</sub>
 
 <br>
 
